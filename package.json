@@ -1,0 +1,22 @@
+{
+  "name": "aura-study-chronometer",
+  "version": "2.0.0",
+  "description": "Aura Study Chronometer \u2014 Low-CPU Glassmorphic Pomodoro, Stopwatch, Anti-Burn-In Clock & YPT-style Study Analytics for Android",
+  "private": true,
+  "scripts": {
+    "cap:sync": "npx cap sync android",
+    "cap:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor-community/keep-awake": "^6.0.0",
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/app": "^6.0.1",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/haptics": "^6.0.1",
+    "@capacitor/local-notifications": "^6.1.1",
+    "@capacitor/status-bar": "^6.0.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}

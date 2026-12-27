@@ -1,0 +1,19 @@
+{
+  "appId": "com.aurastudy.chronometer",
+  "appName": "Aura Study",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#050608"
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_icon_config_sample",
+      "iconColor": "#10B981",
+      "sound": "default"
+    }
+  }
+}
